@@ -1,1 +1,91 @@
-$file:/workspace/su/ai/articles/opusclip-explained-long-video-to-shorts/index.html
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpusClip Explained: Turning One Long Video Into Short Clips | SceneLabs AI</title>
+<meta name="description" content="What OpusClip does, how its clipping, captions, reframing and Virality Score work according to its documentation, and who benefits. Includes a disclosure of our own use.">
+<link rel="canonical" href="https://ai.getscenelabs.com/articles/opusclip-explained-long-video-to-shorts/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="SceneLabs AI" href="/feed.xml">
+<meta property="og:site_name" content="SceneLabs AI"><meta property="og:type" content="article"><meta property="og:title" content="OpusClip Explained: Turning One Long Video Into Short Clips">
+<meta property="og:description" content="What OpusClip does, how its clipping, captions, reframing and Virality Score work according to its documentation, and who benefits. Includes a disclosure of our own use."><meta property="og:url" content="https://ai.getscenelabs.com/articles/opusclip-explained-long-video-to-shorts/"><meta property="og:image" content="https://ai.getscenelabs.com/img/opusclip-explained-long-video-to-shorts.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="OpusClip Explained: Turning One Long Video Into Short Clips"><meta name="twitter:description" content="What OpusClip does, how its clipping, captions, reframing and Virality Score work according to its documentation, and who benefits. Includes a disclosure of our own use."><meta name="twitter:image" content="https://ai.getscenelabs.com/img/opusclip-explained-long-video-to-shorts.jpg">
+<link rel="stylesheet" href="/assets/style.css?v=1f0cfe6d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "OpusClip Explained: Turning One Long Video Into Short Clips", "description": "What OpusClip does, how its clipping, captions, reframing and Virality Score work according to its documentation, and who benefits. Includes a disclosure of our own use.", "image": ["https://ai.getscenelabs.com/img/opusclip-explained-long-video-to-shorts.jpg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "SceneLabs", "url": "https://getscenelabs.com/"}, "publisher": {"@type": "Organization", "name": "SceneLabs", "logo": {"@type": "ImageObject", "url": "https://ai.getscenelabs.com/logo-512.png"}}, "mainEntityOfPage": "https://ai.getscenelabs.com/articles/opusclip-explained-long-video-to-shorts/", "articleSection": "Creator Tools", "wordCount": 878, "inLanguage": "en"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai.getscenelabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Creator Tools", "item": "https://ai.getscenelabs.com/category/creator-tools/"}, {"@type": "ListItem", "position": 3, "name": "OpusClip Explained: Turning One Long Video Into Short Clips", "item": "https://ai.getscenelabs.com/articles/opusclip-explained-long-video-to-shorts/"}]}</script></head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="/" aria-label="SceneLabs AI home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a7bff"/><stop offset="1" stop-color="#36b6ff"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#g)"/><path d="M24 18v28l24-14z" fill="#fff"/><circle cx="47" cy="17" r="3.4" fill="#fff" opacity=".95"/><circle cx="53" cy="24" r="1.9" fill="#fff" opacity=".9"/></svg><span>SceneLabs <small>AI</small></span></a>
+<nav class="main" aria-label="Main"><a href="/">Home</a><a href="/articles/">All articles</a><a href="/category/ai-video-basics/">AI Video Basics</a><a href="/category/creator-tools/">Creator Tools</a><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a><a href="/about/">About</a></nav></div></header>
+<main id="main"><article class="post"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/creator-tools/">Creator Tools</a></nav>
+<h1>OpusClip Explained: Turning One Long Video Into Short Clips</h1>
+<div class="byline"><span>By SceneLabs</span><span>Updated Dec 2026</span><span>4 min read</span></div>
+<p class="lead">What OpusClip does, how its clipping, captions, reframing and Virality Score work according to its documentation, and who benefits. Includes a disclosure of our own use.</p>
+<figure><img src="/img/opusclip-explained-long-video-to-shorts.jpg" alt="Two SceneLabs vertical cover frames, a cartoon goose and a cartoon fish in a bowl, representing finished short clips made for social platforms." width="1200" height="800" fetchpriority="high"></figure>
+<dl class="glance"><div><dt>Best for</dt><dd>Podcasters, interviewers and long-video creators</dd></div><div><dt>Time</dt><dd>10 minute read</dd></div><div><dt>Skill level</dt><dd>Beginner</dd></div></dl><div class="takeaways"><strong>Key takeaways</strong><ul><li>OpusClip takes a long video and finds short clips, adds captions and reframes them for vertical.</li><li>Its Virality Score is an AI estimate from hook, flow, value and trend, not a guarantee.</li><li>It is built for long source videos, so it matters most if you start from longer footage.</li><li>Check the current plans on its site, because limits and prices change.</li></ul></div><details class="toc"><summary>In this guide</summary><ol><li><a href="#what-it-does">What it does</a></li><li><a href="#the-virality-score">The Virality Score</a></li><li><a href="#who-it-is-good-for">Who it is good for</a></li><li><a href="#who-it-is-less-suited-to">Who it is less suited to</a></li><li><a href="#how-to-get-good-results">How to get good results</a></li><li><a href="#pricing-and-limits">Pricing and limits</a></li><li><a href="#alternatives-to-consider">Alternatives to consider</a></li><li><a href="#sources">Sources</a></li><li><a href="#faq">FAQ</a></li></ol></details>
+<aside class="callout c-disclosure">
+<p><strong>Disclosure:</strong> We use OpusClip in some of our own workflows. Some SceneLabs pages elsewhere carry affiliate links for tools in this category. This article contains no affiliate links, and everything below comes from the tool's own documentation and our reading of it.</p>
+</aside>
+<p>OpusClip is a web tool that turns long videos, such as podcasts, interviews, webinars and talks, into short vertical clips for social platforms. This guide explains what it offers according to its public documentation, and who it suits.</p>
+<h2 id="what-it-does">What it does</h2>
+<p>OpusClip's help center describes the basic flow: import a long video, give the AI instructions if you wish, get a set of clips, edit them, and publish. The documentation lists these main features:</p>
+<ul>
+<li><strong>Import from several sources.</strong> You can bring in a long video from online platforms or from local files.</li>
+<li><strong>ClipAnything.</strong> The help center describes ClipAnything as a multimodal clipping model that uses visual, audio and sentiment cues, including for videos with little or no dialogue. You can also use prompts to find specific moments.</li>
+<li><strong>Customisation.</strong> You can choose clip length, adjust aspect ratio, clip a specific timeframe, and add a logo and fonts.</li>
+<li><strong>Brand Kit and Recipes.</strong> A Brand Kit stores your look. A Recipe saves an editing setup so you can reuse it on each new video.</li>
+<li><strong>Editor.</strong> After clips are generated you can change the layout, reframe manually, change captions, add AI emojis or keywords, trim and extend, add text overlays and transitions, remove filler words and pauses, and add AI B-roll or an AI voiceover.</li>
+<li><strong>Captions.</strong> Its caption tool transcribes speech and lets you edit style and text.</li>
+<li><strong>Reframe.</strong> Its homepage describes ReframeAnything, which resizes video for different platforms and keeps moving subjects centred with object tracking, with manual tracking as an option.</li>
+<li><strong>Publishing and export.</strong> You can connect social accounts and schedule posts, or export to XML to continue editing in Adobe Premiere Pro or DaVinci Resolve.</li>
+</ul>
+<h2 id="the-virality-score">The Virality Score</h2>
+<p>Each clip gets a Virality Score from 0 to 99. The help center says the AI evaluates four things: hook, flow, value and trend. Clips are sorted by this score by default. The page also says the score is available on Pro and Starter plans, and not on the free plan.</p>
+<p>How should you treat it? As a sorting aid. It is a model's estimate, and no tool can know how a clip will perform with your audience. Use it to shortlist, then use your own judgement: does the clip start with a clear hook, make sense without context and end cleanly?</p>
+<h2 id="who-it-is-good-for">Who it is good for</h2>
+<ul>
+<li><strong>Podcasters and interviewers</strong> who already have long recordings and want a steady stream of short clips.</li>
+<li><strong>Webinar and course creators</strong> who want highlights.</li>
+<li><strong>Teams</strong> who need a repeatable process with brand templates. The homepage describes team workspaces and an API.</li>
+</ul>
+<h2 id="who-it-is-less-suited-to">Who it is less suited to</h2>
+<ul>
+<li><strong>Creators who make original short videos from scratch.</strong> If your videos are already 15 seconds long, there is nothing to cut down. Our own AI cartoon shorts are generated as short pieces, so a clipping tool matters mostly when you start from longer footage.</li>
+<li><strong>Anyone who needs full manual control.</strong> A professional editor will still give more control. OpusClip's XML export is meant for that handover.</li>
+</ul>
+<h2 id="how-to-get-good-results">How to get good results</h2>
+<ol>
+<li><strong>Start with a clear, well-recorded video.</strong> Good audio gives better transcripts and captions.</li>
+<li><strong>Give the AI a goal.</strong> Use the prompt or timeframe options to narrow what it looks for.</li>
+<li><strong>Review every clip.</strong> Check that quotes are not taken out of context, that names and numbers are right in the captions, and that the start and end feel complete.</li>
+<li><strong>Fix captions.</strong> Auto-captions are good but not perfect. Correct names, brands and technical terms.</li>
+<li><strong>Label if needed.</strong> If you use AI voiceover, AI B-roll or other realistic synthetic media, follow the platform's disclosure rules. See our <a href="/articles/label-ai-generated-videos-tiktok-instagram-youtube/">labelling guide</a>.</li>
+<li><strong>Test different clip lengths</strong> against your own analytics.</li>
+</ol>
+<h2 id="pricing-and-limits">Pricing and limits</h2>
+<p>OpusClip's homepage FAQ, at the time of writing, says new users get a 7-day free trial of the Pro plan with 90 minutes of video processing time, and a free-forever plan with 60 minutes of processing time refreshed monthly. Plans, limits and prices change, so confirm them on the pricing page before you rely on them.</p>
+<h2 id="alternatives-to-consider">Alternatives to consider</h2>
+<p>For a manual approach, you can cut clips in any video editor. We wrote about one option in our <a href="/articles/filmora-ai-features-what-they-do/">Filmora AI features guide</a>. A manual edit is slower, but you control every cut.</p>
+<h2 id="sources">Sources</h2>
+<div class="sources">
+
+* OpusClip Help Center, [Introduction to OpusClip](https://help.opus.pro/docs/article/introduction-to-opusclip)
+* OpusClip Help Center, [What is the Virality Score on OpusClip?](https://help.opus.pro/docs/article/virality-score)
+* OpusClip, [opus.pro](https://www.opus.pro/) (homepage and FAQ, read December 2026)
+
+</div>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can OpusClip clip a video that has no talking?</h3>
+<p>Its documentation says ClipAnything uses visual, audio and sentiment cues, including for videos with little to no dialogue. Results will vary, so test with your own material.</p>
+<h3>Does a high Virality Score guarantee views?</h3>
+<p>No. It is an AI estimate of the clip's potential, based on hook, flow, value and trend.</p>
+<h3>Can I edit the clips afterwards?</h3>
+<p>Yes. It has an in-app editor, and you can export to XML for Premiere Pro or DaVinci Resolve.</p>
+<h3>Is it free?</h3>
+<p>It has a free plan with limits, per its FAQ. Check the current plans on its site.</p>
+<aside class="shop" aria-label="Related products"><h2 class="h2" style="font-size:1.15rem">Related products on Amazon</h2><ul><li><a href="https://www.amazon.com/s?k=usb+podcast+microphone&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">USB podcast microphone</a></li><li><a href="https://www.amazon.com/s?k=1080p+webcam&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Webcam 1080p</a></li><li><a href="https://www.amazon.com/s?k=microphone+boom+arm&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Boom arm for microphone</a></li></ul><p>As an Amazon Associate we earn from qualifying purchases. These links open Amazon search results for the item type, so you can compare brands and prices yourself. They never change what we recommend.</p></aside>
+<p class="sources"><a href="/disclaimer/">Read our disclaimer</a> &middot; Spotted a mistake? Email <a href="mailto:hello@getscenelabs.com">hello@getscenelabs.com</a> and we will fix it.</p>
+</article><div class="related"><h2 class="h2">Keep reading</h2><div class="grid"><article class="card"><img src="/img/filmora-ai-features-what-they-do-sm.jpg" alt="Two frames from a SceneLabs short: a cartoon kettle looking tired and a cartoon toaster oven with steam, showing finished AI clips ready for editing." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/creator-tools/">Creator Tools</a><h3><a href="/articles/filmora-ai-features-what-they-do/">Filmora&#x27;s AI Features: What They Do and Where They Help</a></h3><p>A plain-language tour of the AI tools listed on Wondershare Filmora&#x27;s own feature page: editing helpers, audio tools, text and image features, and how they fit a short-video workflow.</p><div class="meta">3 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/ai-short-video-workflow-idea-to-upload-sm.jpg" alt="Two frames from a SceneLabs AI short: the finished cover with the title &quot;Never Scrub Your Toaster Oven Again&quot; and a cartoon toaster oven smiling after being cleaned." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/workflows-and-updates/">Workflows &amp; Updates</a><h3><a href="/articles/ai-short-video-workflow-idea-to-upload/">Our Workflow for a 15-Second AI Short, From Idea to Upload</a></h3><p>The six-step process we use to turn one idea into a finished 15-second vertical AI video, with real numbers from a recent short and the mistakes we caught on the way.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/image-to-video-vs-text-to-video-sm.jpg" alt="Two frames from a SceneLabs AI short: a worried cartoon kettle before cleaning and the same kettle smiling after, showing a still keyframe used as the start of a clip." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/image-to-video-vs-text-to-video/">Image-to-Video vs Text-to-Video: Which Should You Use for Short Videos?</a></h3><p>Text-to-video is fast for ideas, image-to-video gives you control over the look. Here is when to use each, based on what official guides say and what we do in practice.</p><div class="meta">3 min read &middot; Updated Dec 2026</div></div></article></div></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div style="max-width:340px"><h2>SceneLabs AI</h2><p>Practical guides to AI video creation, AI tools for creators, workflows and how to keep your skills current.</p><p>&copy; 2026 SceneLabs. All rights reserved.</p></div>
+<div><h2>Topics</h2><ul><li><a href="/category/ai-video-basics/">AI Video Basics</a></li><li><a href="/category/creator-tools/">Creator Tools</a></li><li><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a></li><li><a href="/articles/">All articles</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+<div><h2>More from SceneLabs</h2><ul><li><a href="https://tips.getscenelabs.com/">SceneLabs Tips</a> <br><span>Home, kitchen and everyday hacks</span></li><li><a href="https://getscenelabs.com/">getscenelabs.com</a></li></ul></div>
+</div></div></footer></body></html>

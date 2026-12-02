@@ -1,1 +1,4 @@
-$file:/workspace/su/ai/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://ai.getscenelabs.com/sitemap.xml

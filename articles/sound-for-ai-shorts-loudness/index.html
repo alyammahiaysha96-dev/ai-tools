@@ -1,1 +1,98 @@
-$file:/workspace/su/ai/articles/sound-for-ai-shorts-loudness/index.html
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sound for AI Shorts: Music, Effects, Voice and Loudness | SceneLabs AI</title>
+<meta name="description" content="Good sound makes AI video feel finished. Learn how to layer music, effects and voice, set a consistent loudness with ffmpeg, and avoid clipping.">
+<link rel="canonical" href="https://ai.getscenelabs.com/articles/sound-for-ai-shorts-loudness/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="SceneLabs AI" href="/feed.xml">
+<meta property="og:site_name" content="SceneLabs AI"><meta property="og:type" content="article"><meta property="og:title" content="Sound for AI Shorts: Music, Effects, Voice and Loudness">
+<meta property="og:description" content="Good sound makes AI video feel finished. Learn how to layer music, effects and voice, set a consistent loudness with ffmpeg, and avoid clipping."><meta property="og:url" content="https://ai.getscenelabs.com/articles/sound-for-ai-shorts-loudness/"><meta property="og:image" content="https://ai.getscenelabs.com/img/sound-for-ai-shorts-loudness.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Sound for AI Shorts: Music, Effects, Voice and Loudness"><meta name="twitter:description" content="Good sound makes AI video feel finished. Learn how to layer music, effects and voice, set a consistent loudness with ffmpeg, and avoid clipping."><meta name="twitter:image" content="https://ai.getscenelabs.com/img/sound-for-ai-shorts-loudness.jpg">
+<link rel="stylesheet" href="/assets/style.css?v=1f0cfe6d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Sound for AI Shorts: Music, Effects, Voice and Loudness", "description": "Good sound makes AI video feel finished. Learn how to layer music, effects and voice, set a consistent loudness with ffmpeg, and avoid clipping.", "image": ["https://ai.getscenelabs.com/img/sound-for-ai-shorts-loudness.jpg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "SceneLabs", "url": "https://getscenelabs.com/"}, "publisher": {"@type": "Organization", "name": "SceneLabs", "logo": {"@type": "ImageObject", "url": "https://ai.getscenelabs.com/logo-512.png"}}, "mainEntityOfPage": "https://ai.getscenelabs.com/articles/sound-for-ai-shorts-loudness/", "articleSection": "AI Video Basics", "wordCount": 989, "inLanguage": "en"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai.getscenelabs.com/"}, {"@type": "ListItem", "position": 2, "name": "AI Video Basics", "item": "https://ai.getscenelabs.com/category/ai-video-basics/"}, {"@type": "ListItem", "position": 3, "name": "Sound for AI Shorts: Music, Effects, Voice and Loudness", "item": "https://ai.getscenelabs.com/articles/sound-for-ai-shorts-loudness/"}]}</script></head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="/" aria-label="SceneLabs AI home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a7bff"/><stop offset="1" stop-color="#36b6ff"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#g)"/><path d="M24 18v28l24-14z" fill="#fff"/><circle cx="47" cy="17" r="3.4" fill="#fff" opacity=".95"/><circle cx="53" cy="24" r="1.9" fill="#fff" opacity=".9"/></svg><span>SceneLabs <small>AI</small></span></a>
+<nav class="main" aria-label="Main"><a href="/">Home</a><a href="/articles/">All articles</a><a href="/category/ai-video-basics/">AI Video Basics</a><a href="/category/creator-tools/">Creator Tools</a><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a><a href="/about/">About</a></nav></div></header>
+<main id="main"><article class="post"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/ai-video-basics/">AI Video Basics</a></nav>
+<h1>Sound for AI Shorts: Music, Effects, Voice and Loudness</h1>
+<div class="byline"><span>By SceneLabs</span><span>Updated Dec 2026</span><span>4 min read</span></div>
+<p class="lead">Good sound makes AI video feel finished. Learn how to layer music, effects and voice, set a consistent loudness with ffmpeg, and avoid clipping.</p>
+<figure><img src="/img/sound-for-ai-shorts-loudness.jpg" alt="Two cartoon frames from a SceneLabs short: worried wilted herbs on a cutting board and the same herbs standing fresh in a glass of water." width="1200" height="800" fetchpriority="high"></figure>
+<dl class="glance"><div><dt>Best for</dt><dd>Creators finishing a short video</dd></div><div><dt>Time</dt><dd>11 minute read</dd></div><div><dt>Skill level</dt><dd>Intermediate</dd></div></dl><div class="takeaways"><strong>Key takeaways</strong><ul><li>Layer three things: music, sound effects that match the action, and voice if you need it.</li><li>Keep music lower than effects and voice so nothing competes.</li><li>Normalise loudness with ffmpeg&#x27;s loudnorm filter and keep true peaks below about -1 dBTP.</li><li>Some AI video tools can generate audio, but check the result carefully.</li></ul></div><details class="toc"><summary>In this guide</summary><ol><li><a href="#three-layers-of-sound">Three layers of sound</a></li><li><a href="#what-ai-tools-can-generate">What AI tools can generate</a></li><li><a href="#mixing-rules-that-work">Mixing rules that work</a></li><li><a href="#loudness-why-it-matters">Loudness: why it matters</a></li><li><a href="#setting-loudness-with-ffmpeg">Setting loudness with ffmpeg</a></li><li><a href="#avoid-these-mistakes">Avoid these mistakes</a></li><li><a href="#a-10-minute-sound-checklist">A 10-minute sound checklist</a></li><li><a href="#sources">Sources</a></li><li><a href="#faq">FAQ</a></li></ol></details>
+<p>Most people judge a video by how it looks, but they also notice when sound is wrong: a hiss, music too loud over a voice, or silence where an action should make a noise. Sound is cheap to fix and makes a short video feel finished. This guide covers what to add, how to mix it and how to set loudness.</p>
+<h2 id="three-layers-of-sound">Three layers of sound</h2>
+<ol>
+<li><strong>Music.</strong> It sets the mood. Choose music you have the rights to use. We use simple original music built by a script, so we do not depend on a library licence. Platform libraries are another option, but their rules differ, for example on how long a track can run. YouTube's help page notes that you can use most songs for up to 90 seconds in a three-minute Short, though some tracks are limited to 60 or 30 seconds.</li>
+<li><strong>Sound effects.</strong> Small sounds that match actions: a click, a splash, a squeak. They make AI animation feel physical.</li>
+<li><strong>Voice.</strong> Narration or character speech. Keep it short in a 15-second video, and use captions as well, because many people watch with the sound off.</li>
+</ol>
+<h2 id="what-ai-tools-can-generate">What AI tools can generate</h2>
+<p>Some video tools generate sound with the picture. Google's Veo 3.1 guide says the model can generate a complete soundtrack from text instructions, including dialogue in quotation marks, sound effects described clearly, and ambient noise. Other tools only produce silent clips. If your tool produces audio, listen carefully to every clip. Generated sound can be inconsistent between clips, and it may not match the final edit.</p>
+<p>If you replace the sound, mute the originals first and then build your own mix, so you do not get a double layer.</p>
+<h2 id="mixing-rules-that-work">Mixing rules that work</h2>
+<ul>
+<li><strong>Voice first.</strong> If there is speech, it should be clearly the loudest element. Lower the music by about 10 to 15 decibels while the voice speaks. That is a starting point, so use your ears.</li>
+<li><strong>Effects second.</strong> Effects should be noticeable but not sharp. Soften harsh sounds with a small high-frequency cut.</li>
+<li><strong>Music under everything.</strong> In a 15-second short, a gentle track with a clear start and a clean ending is enough.</li>
+<li><strong>Match timing.</strong> Place each effect at the exact frame of the action. Zoom into the timeline to align it.</li>
+<li><strong>Fade the end.</strong> A short fade in the last half second avoids a sudden cut.</li>
+<li><strong>Listen on a phone speaker</strong> as well as headphones, since most viewers use a phone.</li>
+</ul>
+<h2 id="loudness-why-it-matters">Loudness: why it matters</h2>
+<p>If your video is much quieter than others, viewers will turn up the volume and may miss the next video's loudness jump. If it is much louder, platforms may turn it down. The measurement used for this is LUFS (loudness units relative to full scale). A common target for online video is around -14 LUFS. Be aware that YouTube's own help pages do not publish an exact target, so treat -14 LUFS as a widely used guideline and not an official rule.</p>
+<p>A second measurement is true peak (dBTP), the highest level the signal reaches after conversion. Keeping it below about -1 dBTP leaves headroom so that compression on the platform does not cause distortion.</p>
+<p>Our toaster oven short measured about -14.2 LUFS and a true peak of -1.3 dBTP, which is the range we aim for.</p>
+<h2 id="setting-loudness-with-ffmpeg">Setting loudness with ffmpeg</h2>
+<p>ffmpeg's loudnorm filter measures and normalises loudness. The documented approach is two passes: first measure, then apply the measured values.</p>
+<p>First pass (measurement only):</p>
+<p><code>ffmpeg -i input.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json" -f null -</code></p>
+<p>It prints values such as measured_I, measured_TP, measured_LRA, measured_thresh and offset. In the second pass you give those values back, and add <code>linear=true</code> for a more transparent result:</p>
+<p><code>ffmpeg -i input.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=...:measured_TP=...:measured_LRA=...:measured_thresh=...:offset=...:linear=true" output.wav</code></p>
+<p>Replace the dots with the numbers from the first pass. The ffmpeg documentation explains that linear mode is used only if the measurement allows it; otherwise it falls back to dynamic mode. Apply the filter to the audio, then combine it with your video without re-encoding the picture.</p>
+<aside class="callout c-tip">
+<p><strong>Tip:</strong> Run the loudness step once, at the end, on the finished mix. If you normalise each part separately and then mix them, the result will be different.</p>
+</aside>
+<h2 id="avoid-these-mistakes">Avoid these mistakes</h2>
+<ul>
+<li><strong>Clipping.</strong> If the waveform hits the top, the sound is distorted. Lower the master level.</li>
+<li><strong>Music with rights problems.</strong> A copyright claim can block or demonetise a video. YouTube's help page notes that a Short longer than one minute with an active copyright claim is blocked.</li>
+<li><strong>Hiss and hum.</strong> Use a noise reduction tool lightly, since heavy use makes voices sound watery.</li>
+<li><strong>Forgotten subtitles.</strong> Captions help viewers who watch muted.</li>
+<li><strong>Mono compatibility.</strong> Check the mix in mono, because some phone speakers and apps fold stereo into mono.</li>
+</ul>
+<h2 id="a-10-minute-sound-checklist">A 10-minute sound checklist</h2>
+<ol>
+<li>Choose or create the music, and fade it in and out.</li>
+<li>Add three to five effects that match the main actions.</li>
+<li>Add voice, if any, and lower the music under it.</li>
+<li>Listen on headphones and on a phone.</li>
+<li>Run the loudness pass and check peaks.</li>
+<li>Export and listen one more time to the final file.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<div class="sources">
+
+* Google Cloud, [Ultimate prompting guide for Veo 3.1](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1) (October 2025)
+* FFmpeg, [Filters documentation (loudnorm)](https://ffmpeg.org/ffmpeg-filters.html)
+* YouTube Help, [Understand three-minute YouTube Shorts](https://support.google.com/youtube/answer/15424877)
+
+</div>
+
+<h2 id="faq">FAQ</h2>
+<h3>What is the right loudness for Reels, TikTok and Shorts?</h3>
+<p>There is no single published number that applies everywhere. Around -14 LUFS with true peaks below -1 dBTP is a common, safe target. Check each platform's help pages for any change.</p>
+<h3>Can I use music from a trending sound?</h3>
+<p>Platform music libraries have their own terms, and they usually apply only inside that platform. Check the terms before reusing a track elsewhere.</p>
+<h3>Do I need a voice in every video?</h3>
+<p>No. Many short videos work with music, effects and text.</p>
+<h3>Is AI-generated music safe to use?</h3>
+<p>It depends on the tool's terms. Read them, and remember that YouTube asks creators to disclose AI-generated music that is the main focus of a video.</p>
+<aside class="shop" aria-label="Related products"><h2 class="h2" style="font-size:1.15rem">Related products on Amazon</h2><ul><li><a href="https://www.amazon.com/s?k=closed+back+monitor+headphones&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Closed-back monitor headphones</a></li><li><a href="https://www.amazon.com/s?k=usb+microphone+with+pop+filter&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Pop filter and USB microphone</a></li><li><a href="https://www.amazon.com/s?k=portable+audio+recorder&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Portable audio recorder</a></li></ul><p>As an Amazon Associate we earn from qualifying purchases. These links open Amazon search results for the item type, so you can compare brands and prices yourself. They never change what we recommend.</p></aside>
+<p class="sources"><a href="/disclaimer/">Read our disclaimer</a> &middot; Spotted a mistake? Email <a href="mailto:hello@getscenelabs.com">hello@getscenelabs.com</a> and we will fix it.</p>
+</article><div class="related"><h2 class="h2">Keep reading</h2><div class="grid"><article class="card"><img src="/img/image-to-video-vs-text-to-video-sm.jpg" alt="Two frames from a SceneLabs AI short: a worried cartoon kettle before cleaning and the same kettle smiling after, showing a still keyframe used as the start of a clip." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/image-to-video-vs-text-to-video/">Image-to-Video vs Text-to-Video: Which Should You Use for Short Videos?</a></h3><p>Text-to-video is fast for ideas, image-to-video gives you control over the look. Here is when to use each, based on what official guides say and what we do in practice.</p><div class="meta">3 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/ai-video-prompt-formula-sm.jpg" alt="Two frames from a SceneLabs AI short: two worried cartoon bananas on a kitchen counter and the same bananas smiling and fresh after the fix." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/ai-video-prompt-formula/">How to Write AI Video Prompts: A Five-Part Formula That Works</a></h3><p>A simple five-part structure for video prompts, the rules Runway and Google recommend, and a one-action-per-shot habit.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/keep-ai-characters-consistent-across-shots-sm.jpg" alt="Two cover frames from SceneLabs series episodes: a cartoon carrot and eggplant arguing over an avocado, and a cartoon chef in a bright restaurant." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/keep-ai-characters-consistent-across-shots/">How to Keep an AI Character Consistent Across Shots</a></h3><p>Characters that change face, colour or outfit between shots break a story. Here are the habits that keep them stable: a character sheet, reference images, simple designs and strict checks.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article></div></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div style="max-width:340px"><h2>SceneLabs AI</h2><p>Practical guides to AI video creation, AI tools for creators, workflows and how to keep your skills current.</p><p>&copy; 2026 SceneLabs. All rights reserved.</p></div>
+<div><h2>Topics</h2><ul><li><a href="/category/ai-video-basics/">AI Video Basics</a></li><li><a href="/category/creator-tools/">Creator Tools</a></li><li><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a></li><li><a href="/articles/">All articles</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+<div><h2>More from SceneLabs</h2><ul><li><a href="https://tips.getscenelabs.com/">SceneLabs Tips</a> <br><span>Home, kitchen and everyday hacks</span></li><li><a href="https://getscenelabs.com/">getscenelabs.com</a></li></ul></div>
+</div></div></footer></body></html>

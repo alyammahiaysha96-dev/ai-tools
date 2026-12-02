@@ -1,1 +1,95 @@
-$file:/workspace/su/ai/articles/keep-ai-characters-consistent-across-shots/index.html
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Keep an AI Character Consistent Across Shots | SceneLabs AI</title>
+<meta name="description" content="Characters that change face, colour or outfit between shots break a story. Here are the habits that keep them stable: a character sheet, reference images, simple designs and strict checks.">
+<link rel="canonical" href="https://ai.getscenelabs.com/articles/keep-ai-characters-consistent-across-shots/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="SceneLabs AI" href="/feed.xml">
+<meta property="og:site_name" content="SceneLabs AI"><meta property="og:type" content="article"><meta property="og:title" content="How to Keep an AI Character Consistent Across Shots">
+<meta property="og:description" content="Characters that change face, colour or outfit between shots break a story. Here are the habits that keep them stable: a character sheet, reference images, simple designs and strict checks."><meta property="og:url" content="https://ai.getscenelabs.com/articles/keep-ai-characters-consistent-across-shots/"><meta property="og:image" content="https://ai.getscenelabs.com/img/keep-ai-characters-consistent-across-shots.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How to Keep an AI Character Consistent Across Shots"><meta name="twitter:description" content="Characters that change face, colour or outfit between shots break a story. Here are the habits that keep them stable: a character sheet, reference images, simple designs and strict checks."><meta name="twitter:image" content="https://ai.getscenelabs.com/img/keep-ai-characters-consistent-across-shots.jpg">
+<link rel="stylesheet" href="/assets/style.css?v=1f0cfe6d">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Keep an AI Character Consistent Across Shots", "description": "Characters that change face, colour or outfit between shots break a story. Here are the habits that keep them stable: a character sheet, reference images, simple designs and strict checks.", "image": ["https://ai.getscenelabs.com/img/keep-ai-characters-consistent-across-shots.jpg"], "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "SceneLabs", "url": "https://getscenelabs.com/"}, "publisher": {"@type": "Organization", "name": "SceneLabs", "logo": {"@type": "ImageObject", "url": "https://ai.getscenelabs.com/logo-512.png"}}, "mainEntityOfPage": "https://ai.getscenelabs.com/articles/keep-ai-characters-consistent-across-shots/", "articleSection": "AI Video Basics", "wordCount": 875, "inLanguage": "en"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai.getscenelabs.com/"}, {"@type": "ListItem", "position": 2, "name": "AI Video Basics", "item": "https://ai.getscenelabs.com/category/ai-video-basics/"}, {"@type": "ListItem", "position": 3, "name": "How to Keep an AI Character Consistent Across Shots", "item": "https://ai.getscenelabs.com/articles/keep-ai-characters-consistent-across-shots/"}]}</script></head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="/" aria-label="SceneLabs AI home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a7bff"/><stop offset="1" stop-color="#36b6ff"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#g)"/><path d="M24 18v28l24-14z" fill="#fff"/><circle cx="47" cy="17" r="3.4" fill="#fff" opacity=".95"/><circle cx="53" cy="24" r="1.9" fill="#fff" opacity=".9"/></svg><span>SceneLabs <small>AI</small></span></a>
+<nav class="main" aria-label="Main"><a href="/">Home</a><a href="/articles/">All articles</a><a href="/category/ai-video-basics/">AI Video Basics</a><a href="/category/creator-tools/">Creator Tools</a><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a><a href="/about/">About</a></nav></div></header>
+<main id="main"><article class="post"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/ai-video-basics/">AI Video Basics</a></nav>
+<h1>How to Keep an AI Character Consistent Across Shots</h1>
+<div class="byline"><span>By SceneLabs</span><span>Updated Dec 2026</span><span>4 min read</span></div>
+<p class="lead">Characters that change face, colour or outfit between shots break a story. Here are the habits that keep them stable: a character sheet, reference images, simple designs and strict checks.</p>
+<figure><img src="/img/keep-ai-characters-consistent-across-shots.jpg" alt="Two cover frames from SceneLabs series episodes: a cartoon carrot and eggplant arguing over an avocado, and a cartoon chef in a bright restaurant." width="1200" height="800" fetchpriority="high"></figure>
+<dl class="glance"><div><dt>Best for</dt><dd>Series, ads and multi-shot stories</dd></div><div><dt>Time</dt><dd>12 minute read</dd></div><div><dt>Skill level</dt><dd>Intermediate</dd></div></dl><div class="takeaways"><strong>Key takeaways</strong><ul><li>Create one approved character image set before you make any shot.</li><li>Use reference images or the same starting frame for each new shot, if your tool supports it.</li><li>Simple, distinctive designs stay consistent better than detailed ones.</li><li>Compare every new clip against the character sheet before you accept it.</li></ul></div><details class="toc"><summary>In this guide</summary><ol><li><a href="#why-characters-drift">Why characters drift</a></li><li><a href="#step-1-design-for-consistency">Step 1: Design for consistency</a></li><li><a href="#step-2-make-a-character-sheet">Step 2: Make a character sheet</a></li><li><a href="#step-3-use-the-references">Step 3: Use the references</a></li><li><a href="#step-4-build-shots-from-keyframes">Step 4: Build shots from keyframes</a></li><li><a href="#step-5-keep-the-prompt-stable">Step 5: Keep the prompt stable</a></li><li><a href="#step-6-check-every-clip">Step 6: Check every clip</a></li><li><a href="#when-it-still-goes-wrong">When it still goes wrong</a></li><li><a href="#a-simple-consistency-checklist">A simple consistency checklist</a></li><li><a href="#sources">Sources</a></li><li><a href="#faq">FAQ</a></li></ol></details>
+<p>If a character's face, colour or clothes change between shots, viewers notice immediately. Consistency is one of the hardest parts of AI video, because most models create each clip independently. The good news is that you can improve it a lot with planning and a few features that now exist in many tools.</p>
+<h2 id="why-characters-drift">Why characters drift</h2>
+<p>Each generation starts from a prompt, and sometimes an image. Small differences in the prompt, in the starting frame or in the model's interpretation can change a nose, a hairstyle, a logo or a colour. The more detail a design has, the more there is to get wrong.</p>
+<h2 id="step-1-design-for-consistency">Step 1: Design for consistency</h2>
+<ul>
+<li><strong>Choose a simple, distinctive silhouette.</strong> A cartoon avocado, a goose, or a cheerful oven is easier to repeat than a realistic person in a patterned outfit.</li>
+<li><strong>Limit the colours.</strong> Two or three main colours are easier to hold than ten.</li>
+<li><strong>Avoid small text and logos on the character,</strong> because AI models often distort them. Add text later in your editor.</li>
+<li><strong>Pick one art style</strong> and write it as one sentence you can reuse.</li>
+</ul>
+<p>Our own recurring shorts use cartoon objects and animals, and a small cast of 3D cartoon characters, precisely because these designs are easier to keep stable than photorealistic faces.</p>
+<h2 id="step-2-make-a-character-sheet">Step 2: Make a character sheet</h2>
+<p>Before making a story, generate and approve a small set of images for each character: a front view, a three-quarter view, and a few expressions such as happy, worried and surprised. Save them in a folder and name them clearly. This is your reference. Every future shot is compared against it.</p>
+<h2 id="step-3-use-the-references">Step 3: Use the references</h2>
+<p>Different tools offer different ways to carry a look from one shot to the next.</p>
+<ul>
+<li><strong>Reference images.</strong> Google's Veo 3.1 guide describes "ingredients to video," in which you provide reference images of a scene, character, object or style to maintain a consistent aesthetic across multiple shots.</li>
+<li><strong>First and last frame.</strong> The same guide describes giving a start image and an end image so the model creates the transition between them.</li>
+<li><strong>Image-to-video.</strong> Runway's Gen-4 guide explains that the input image establishes the subject, composition, colours, lighting and style, which is why starting from an approved image keeps a character's look stable. See our <a href="/articles/image-to-video-vs-text-to-video/">image-to-video guide</a>.</li>
+</ul>
+<p>Whatever your tool offers, the rule is the same: start every shot from the same approved images and reuse the same style sentence in the prompt.</p>
+<h2 id="step-4-build-shots-from-keyframes">Step 4: Build shots from keyframes</h2>
+<p>Generate a keyframe image for each shot with the same character references, approve it, and only then animate. If the face is wrong in the keyframe, fix it there. It is far cheaper to regenerate an image than a clip. We explain the whole process in our <a href="/articles/ai-short-video-workflow-idea-to-upload/">short video workflow</a>.</p>
+<h2 id="step-5-keep-the-prompt-stable">Step 5: Keep the prompt stable</h2>
+<ul>
+<li>Copy and paste a fixed "character line" such as "a round green avocado with a smooth glossy skin, large brown eyes and a small friendly mouth," and use it every time.</li>
+<li>Avoid synonyms. If you call it "green" in one prompt and "lime" in the next, the model may change the shade.</li>
+<li>Keep the same environment line for scenes that happen in the same place.</li>
+</ul>
+<h2 id="step-6-check-every-clip">Step 6: Check every clip</h2>
+<p>Put the new clip next to the character sheet. Check the face shape, the eye size, the colours, the proportions and any accessories. Look at the first frame and the last frame, since drift often appears at the end of a clip. If it is wrong, regenerate it instead of trying to fix it in editing.</p>
+<h2 id="when-it-still-goes-wrong">When it still goes wrong</h2>
+<ul>
+<li><strong>Switch to a closer shot.</strong> Close-ups hide proportion errors in the body.</li>
+<li><strong>Shorten the clip.</strong> Drift accumulates over time, so a three-second clip stays truer than a ten-second one.</li>
+<li><strong>Reduce the motion.</strong> Fast turns and big gestures cause more distortion.</li>
+<li><strong>Keep the character facing the camera,</strong> or in profile, if three-quarter views keep failing.</li>
+<li><strong>Accept small differences.</strong> Cartoon characters in a short are forgiving, and viewers care more about the story than about tiny variations.</li>
+</ul>
+<h2 id="a-simple-consistency-checklist">A simple consistency checklist</h2>
+<ol>
+<li>Character sheet approved and saved.</li>
+<li>Reference image used in every shot.</li>
+<li>Same style sentence and character line in every prompt.</li>
+<li>Every clip compared against the sheet.</li>
+<li>Text added in the editor, not in the generated frame.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<div class="sources">
+
+* Google Cloud, [Ultimate prompting guide for Veo 3.1](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1) (October 2025)
+* Runway, [Gen-4 Video Prompting Guide](https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide)
+
+</div>
+
+<p>Features such as reference images are evolving fast, and other tools offer their own versions. Check the current documentation of the tool you use.</p>
+<h2 id="faq">FAQ</h2>
+<h3>Can I keep a realistic human face consistent?</h3>
+<p>It is harder than a cartoon character, and results vary by tool. If you use a real person's likeness, you also need their permission, and platform rules on realistic AI content apply. See our <a href="/articles/label-ai-generated-videos-tiktok-instagram-youtube/">labelling guide</a>.</p>
+<h3>Should I add text inside the generated image?</h3>
+<p>No. AI-generated text is often misspelled or distorted. Add text in your editor.</p>
+<h3>How many reference images do I need?</h3>
+<p>Start with one clear front view and a few expressions. Add more only when a specific angle keeps failing.</p>
+<h3>Does the same prompt always give the same character?</h3>
+<p>No. Even with an identical prompt, results can differ. That is why reference images and approval steps matter.</p>
+<aside class="shop" aria-label="Related products"><h2 class="h2" style="font-size:1.15rem">Related products on Amazon</h2><ul><li><a href="https://www.amazon.com/s?k=sketchbook+for+character+design&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Sketchbook for character design</a></li><li><a href="https://www.amazon.com/s?k=drawing+tablet+for+beginners&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Drawing tablet</a></li><li><a href="https://www.amazon.com/s?k=portable+ssd+1tb&amp;tag=scenelabs-20" rel="sponsored nofollow noopener" target="_blank">Storage drive for project files</a></li></ul><p>As an Amazon Associate we earn from qualifying purchases. These links open Amazon search results for the item type, so you can compare brands and prices yourself. They never change what we recommend.</p></aside>
+<p class="sources"><a href="/disclaimer/">Read our disclaimer</a> &middot; Spotted a mistake? Email <a href="mailto:hello@getscenelabs.com">hello@getscenelabs.com</a> and we will fix it.</p>
+</article><div class="related"><h2 class="h2">Keep reading</h2><div class="grid"><article class="card"><img src="/img/image-to-video-vs-text-to-video-sm.jpg" alt="Two frames from a SceneLabs AI short: a worried cartoon kettle before cleaning and the same kettle smiling after, showing a still keyframe used as the start of a clip." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/image-to-video-vs-text-to-video/">Image-to-Video vs Text-to-Video: Which Should You Use for Short Videos?</a></h3><p>Text-to-video is fast for ideas, image-to-video gives you control over the look. Here is when to use each, based on what official guides say and what we do in practice.</p><div class="meta">3 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/ai-video-prompt-formula-sm.jpg" alt="Two frames from a SceneLabs AI short: two worried cartoon bananas on a kitchen counter and the same bananas smiling and fresh after the fix." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/ai-video-prompt-formula/">How to Write AI Video Prompts: A Five-Part Formula That Works</a></h3><p>A simple five-part structure for video prompts, the rules Runway and Google recommend, and a one-action-per-shot habit.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/sound-for-ai-shorts-loudness-sm.jpg" alt="Two cartoon frames from a SceneLabs short: worried wilted herbs on a cutting board and the same herbs standing fresh in a glass of water." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/sound-for-ai-shorts-loudness/">Sound for AI Shorts: Music, Effects, Voice and Loudness</a></h3><p>Good sound makes AI video feel finished. Learn how to layer music, effects and voice, set a consistent loudness with ffmpeg, and avoid clipping.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article></div></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div style="max-width:340px"><h2>SceneLabs AI</h2><p>Practical guides to AI video creation, AI tools for creators, workflows and how to keep your skills current.</p><p>&copy; 2026 SceneLabs. All rights reserved.</p></div>
+<div><h2>Topics</h2><ul><li><a href="/category/ai-video-basics/">AI Video Basics</a></li><li><a href="/category/creator-tools/">Creator Tools</a></li><li><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a></li><li><a href="/articles/">All articles</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+<div><h2>More from SceneLabs</h2><ul><li><a href="https://tips.getscenelabs.com/">SceneLabs Tips</a> <br><span>Home, kitchen and everyday hacks</span></li><li><a href="https://getscenelabs.com/">getscenelabs.com</a></li></ul></div>
+</div></div></footer></body></html>

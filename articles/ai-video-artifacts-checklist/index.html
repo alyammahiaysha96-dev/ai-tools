@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Video Artifacts: A Checklist | SceneLabs AI</title>
+<meta name="description" content="AI video artifacts checklist: how to spot distorted faces, hands, flicker, warping and bad text, then fix them with simpler prompts, regeneration or">
+<link rel="canonical" href="https://ai.getscenelabs.com/articles/ai-video-artifacts-checklist/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="SceneLabs AI" href="/feed.xml">
+<meta property="og:site_name" content="SceneLabs AI"><meta property="og:type" content="article"><meta property="og:title" content="AI Video Artifacts: A Checklist">
+<meta property="og:description" content="AI video artifacts checklist: how to spot distorted faces, hands, flicker, warping and bad text, then fix them with simpler prompts, regeneration or"><meta property="og:url" content="https://ai.getscenelabs.com/articles/ai-video-artifacts-checklist/"><meta property="og:image" content="https://ai.getscenelabs.com/img/ai-video-artifacts-checklist.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI Video Artifacts: A Checklist"><meta name="twitter:description" content="AI video artifacts checklist: how to spot distorted faces, hands, flicker, warping and bad text, then fix them with simpler prompts, regeneration or"><meta name="twitter:image" content="https://ai.getscenelabs.com/img/ai-video-artifacts-checklist.jpg">
+<link rel="stylesheet" href="/assets/style.css?v=ac4ea469">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Video Artifacts: A Checklist for Spotting and Fixing Them", "description": "AI video artifacts checklist: how to spot distorted faces, hands, flicker, warping and bad text, then fix them with simpler prompts, regeneration or editing.", "image": ["https://ai.getscenelabs.com/img/ai-video-artifacts-checklist.jpg"], "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "SceneLabs", "url": "https://getscenelabs.com/"}, "publisher": {"@type": "Organization", "name": "SceneLabs", "logo": {"@type": "ImageObject", "url": "https://ai.getscenelabs.com/logo-512.png"}}, "mainEntityOfPage": "https://ai.getscenelabs.com/articles/ai-video-artifacts-checklist/", "articleSection": "AI Video Basics", "wordCount": 1396, "inLanguage": "en"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai.getscenelabs.com/"}, {"@type": "ListItem", "position": 2, "name": "AI Video Basics", "item": "https://ai.getscenelabs.com/category/ai-video-basics/"}, {"@type": "ListItem", "position": 3, "name": "AI Video Artifacts: A Checklist for Spotting and Fixing Them", "item": "https://ai.getscenelabs.com/articles/ai-video-artifacts-checklist/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are the most common AI video artifacts?", "acceptedAnswer": {"@type": "Answer", "text": "Common issues include distorted faces, incorrect hands, changing object shapes, flickering backgrounds, unnatural movement, inconsistent lighting, and unstable perspective."}}, {"@type": "Question", "name": "Can AI video artifacts be fixed after generation?", "acceptedAnswer": {"@type": "Answer", "text": "Some artifacts can be reduced through editing, selective regeneration, or targeted correction. Severe distortions may require generating the shot again."}}, {"@type": "Question", "name": "Why do AI video backgrounds flicker?", "acceptedAnswer": {"@type": "Answer", "text": "Background flicker can occur when the generated frames do not maintain consistent textures, edges, or spatial relationships throughout the clip."}}, {"@type": "Question", "name": "How can I reduce AI video artifacts in image-to-video generation?", "acceptedAnswer": {"@type": "Answer", "text": "Start with a clear reference image, use simple motion instructions, avoid crowded scenes, and keep camera movement restrained."}}, {"@type": "Question", "name": "Should I regenerate a clip if I notice an artifact?", "acceptedAnswer": {"@type": "Answer", "text": "Regenerate when the artifact affects the subject, action, or continuity and cannot be corrected cleanly. Minor imperfections may be acceptable if they do not distract from the intended message."}}]}</script></head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="/" aria-label="SceneLabs AI home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a7bff"/><stop offset="1" stop-color="#36b6ff"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#g)"/><path d="M24 18v28l24-14z" fill="#fff"/><circle cx="47" cy="17" r="3.4" fill="#fff" opacity=".95"/><circle cx="53" cy="24" r="1.9" fill="#fff" opacity=".9"/></svg><span>SceneLabs <small>AI</small></span></a>
+<nav class="main" aria-label="Main"><a href="/">Home</a><a href="/articles/">All articles</a><a href="/category/ai-video-basics/">AI Video Basics</a><a href="/category/creator-tools/">Creator Tools</a><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a><a href="/about/">About</a></nav></div></header>
+<main id="main"><article class="post"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/ai-video-basics/">AI Video Basics</a></nav>
+<h1>AI Video Artifacts: A Checklist for Spotting and Fixing Them</h1>
+<div class="byline"><span>By SceneLabs</span><span>Updated Dec 2026</span><span>6 min read</span></div>
+<p class="lead">AI video artifacts checklist: how to spot distorted faces, hands, flicker, warping and bad text, then fix them with simpler prompts, regeneration or editing.</p>
+<figure><img src="/img/ai-video-artifacts-checklist.jpg" alt="SceneLabs AI infographic with a checklist of common AI video artifacts: faces, hands, flicker, warping, text and motion." width="1200" height="800" fetchpriority="high"></figure>
+<dl class="glance"><div><dt>Best for</dt><dd>Reviewing clips before you post</dd></div><div><dt>Time</dt><dd>9 minute read</dd></div><div><dt>Skill level</dt><dd>Beginner</dd></div></dl><div class="takeaways"><strong>Key takeaways</strong><ul><li>Pause on suspicious frames, then watch the surrounding motion to see if the problem repeats.</li><li>Fix prevention first: a clear reference image, one main action and simple camera movement.</li><li>Regenerate when the subject or continuity is affected. Edit around minor flaws.</li><li>Research on ten video generators found most struggle to produce legible text.</li></ul></div><details class="toc"><summary>In this guide</summary><ol><li><a href="#what-are-ai-video-artifacts">What Are AI Video Artifacts?</a></li><li><a href="#the-ai-video-artifact-checklist">The AI Video Artifact Checklist</a></li><li><a href="#how-to-review-and-fix-artifacts">How to Review and Fix Artifacts</a></li><li><a href="#what-the-tool-makers-and-researchers-say">What the Tool Makers and Researchers Say</a></li><li><a href="#preventing-ai-video-artifacts-before-generation">Preventing AI Video Artifacts Before Generation</a></li><li><a href="#related-guides">Related Guides</a></li><li><a href="#sources">Sources</a></li><li><a href="#faq">FAQ</a></li></ol></details>
+<p>AI video artifacts are visual or motion-related errors that appear in generated footage. They can make a scene look unnatural, distract viewers, or break the illusion of a continuous shot. Learning to identify and correct common AI video artifacts helps creators produce cleaner, more consistent short videos.</p>
+<p>Some problems are obvious, such as distorted faces or extra fingers. Others are subtle: a background that shifts slightly, a shadow that changes direction, or an object that gradually loses its shape. A systematic review makes these issues easier to detect before editing and publishing.</p>
+<h2 id="what-are-ai-video-artifacts">What Are AI Video Artifacts?</h2>
+<p>AI video artifacts are unwanted inconsistencies introduced during video generation, image-to-video animation, or other AI-assisted visual processes.</p>
+<p>They may affect:</p>
+<ul>
+<li>Appearance: faces, hands, clothing, objects, and textures.</li>
+<li>Motion: walking, turning, gestures, and object movement.</li>
+<li>Continuity: changes between frames or shots.</li>
+<li>Lighting: shadows, reflections, highlights, and exposure.</li>
+<li>Composition: framing, perspective, and background details.</li>
+</ul>
+<p>Not every unusual visual effect is an artifact. Some may be intentional stylistic choices. The goal is to identify errors that conflict with the scene's intended appearance or make the footage difficult to understand.</p>
+<h2 id="the-ai-video-artifact-checklist">The AI Video Artifact Checklist</h2>
+<p>Use this checklist when reviewing generated footage. Pause on suspicious frames, then watch the surrounding motion to determine whether the issue is isolated or persistent.</p>
+<h3>1. Face and Identity Distortion</h3>
+<p>Faces may change subtly as a subject moves. Eyes can shift position, facial proportions may fluctuate, or a recognizable face may become noticeably different during a turn.</p>
+<p>Check for:</p>
+<ul>
+<li>Eyes that change shape or alignment.</li>
+<li>Facial features that move independently.</li>
+<li>Skin texture that flickers.</li>
+<li>Hairlines that change between frames.</li>
+<li>A face that becomes less consistent during movement.</li>
+</ul>
+<p><strong>Correction:</strong> Use a clear reference image when appropriate. Keep the subject's description consistent, avoid unnecessary camera movement, and inspect facial motion at normal playback speed.</p>
+<h3>2. Hand and Finger Errors</h3>
+<p>Hands are particularly challenging in generated footage because fingers frequently overlap, bend, or interact with objects.</p>
+<p>Look for:</p>
+<ul>
+<li>Fingers that merge or disappear.</li>
+<li>Extra or missing digits.</li>
+<li>Hands that change size.</li>
+<li>Incorrect finger positions around objects.</li>
+<li>Gestures that look physically impossible.</li>
+</ul>
+<p><strong>Correction:</strong> Simplify the action. Instead of asking for a complicated hand gesture, use a natural, restrained movement. Keep hands clearly visible when they are important to the scene.</p>
+<h3>3. Object Shape Changes</h3>
+<p>Objects may gradually transform during a clip. A cup can become wider, a bag may change its structure, or a product can lose important design details.</p>
+<p>Check whether:</p>
+<ul>
+<li>The object retains its original shape.</li>
+<li>Logos or printed details remain stable.</li>
+<li>Edges and proportions change unexpectedly.</li>
+<li>Objects merge with nearby surfaces.</li>
+<li>A held object remains connected to the hand.</li>
+</ul>
+<p><strong>Correction:</strong> Reduce the number of interacting objects. Use a strong reference image and describe the object's important physical features clearly.</p>
+<h3>4. Background Flicker and Texture Shimmer</h3>
+<p>Backgrounds can appear unstable even when the camera is supposed to remain still. Fine textures, walls, foliage, and repeated patterns may flicker or crawl.</p>
+<p>Common signs include:</p>
+<ul>
+<li>Walls changing texture.</li>
+<li>Windows shifting shape.</li>
+<li>Leaves appearing and disappearing.</li>
+<li>Patterns moving without a reason.</li>
+<li>Background details becoming sharper or softer unpredictably.</li>
+</ul>
+<p><strong>Correction:</strong> Choose simpler backgrounds when possible. Avoid excessive fine detail and inspect stationary areas separately from the moving subject.</p>
+<h3>5. Unnatural Motion and Physics</h3>
+<p>AI-generated movement may lack realistic weight, balance, or timing. A person can slide instead of walking, or an object may accelerate without a clear cause.</p>
+<p>Look for:</p>
+<ul>
+<li>Feet sliding across the ground.</li>
+<li>Objects floating or passing through surfaces.</li>
+<li>Limbs bending unnaturally.</li>
+<li>Sudden changes in speed.</li>
+<li>Movement that stops or reverses unexpectedly.</li>
+</ul>
+<p><strong>Correction:</strong> Describe one clear action at a time. Specify the direction and pace of movement, and avoid combining several complex actions into a short clip.</p>
+<h3>6. Temporal Flicker and Frame Inconsistency</h3>
+<p>Temporal inconsistency occurs when visual details change from frame to frame rather than remaining stable throughout the shot.</p>
+<p>Examples include:</p>
+<ul>
+<li>Clothing changing color.</li>
+<li>Accessories appearing and disappearing.</li>
+<li>Hair length fluctuating.</li>
+<li>Small objects jumping between positions.</li>
+<li>Brightness pulsing without a lighting change.</li>
+</ul>
+<p><strong>Correction:</strong> Keep the scene description consistent and avoid unnecessary changes in lighting, wardrobe, or camera position. If the problem persists, regenerate the affected section or use a more stable source image.</p>
+<h3>7. Lighting, Shadows, and Reflections</h3>
+<p>Lighting errors can make an otherwise convincing scene feel artificial.</p>
+<p>Check for:</p>
+<ul>
+<li>Shadows pointing in conflicting directions.</li>
+<li>Reflections that do not match nearby objects.</li>
+<li>Highlights appearing on the wrong surfaces.</li>
+<li>Exposure changing without a reason.</li>
+<li>Light sources that seem to move independently.</li>
+</ul>
+<p><strong>Correction:</strong> Establish the lighting direction in the prompt. Keep the environment and light source consistent, especially in scenes with reflective surfaces.</p>
+<h3>8. Camera and Perspective Errors</h3>
+<p>Camera movement can introduce distortions when the generated scene cannot maintain a consistent perspective.</p>
+<p>Look for:</p>
+<ul>
+<li>Buildings bending during a pan.</li>
+<li>Objects changing relative size.</li>
+<li>Horizon lines shifting.</li>
+<li>Camera movement that feels uneven.</li>
+<li>Distorted edges during zooms.</li>
+</ul>
+<p><strong>Correction:</strong> Use simple camera instructions. A slow push-in or gentle pan is often easier to maintain than a complex combination of movements.</p>
+<h2 id="how-to-review-and-fix-artifacts">How to Review and Fix Artifacts</h2>
+<p>A reliable review process separates visual problems from motion problems.</p>
+<h3>Step 1: Watch the Entire Clip</h3>
+<p>Watch the footage at normal speed without stopping. Note anything that feels distracting or physically impossible.</p>
+<h3>Step 2: Inspect Suspicious Frames</h3>
+<p>Pause at the moments where an error appears. Compare the affected frame with the frames immediately before and after it.</p>
+<h3>Step 3: Identify the Main Cause</h3>
+<p>Determine whether the problem comes from the subject, background, motion, lighting, or camera movement. Avoid changing the entire prompt when only one element is failing.</p>
+<h3>Step 4: Make a Targeted Correction</h3>
+<p>Use a more specific prompt, a simpler action, a cleaner reference image, or a revised camera instruction. Change one major variable at a time so the result is easier to evaluate.</p>
+<h3>Step 5: Review the New Result</h3>
+<p>Check whether the correction solved the original problem without introducing a new one. Pay particular attention to continuity and the final frame.</p>
+<h2 id="what-the-tool-makers-and-researchers-say">What the Tool Makers and Researchers Say</h2>
+<p>Runway's Gen-4 prompting guide advises starting with a simple prompt that captures the essential motion, then adding one new element at a time. That makes it easier to see which instruction causes an artifact. It also says too many disparate or contradictory instructions can give unintended results. On text, the T2VTextBench benchmark tested ten video generators and found that most struggle to generate legible, consistent on-screen text, so add words in editing instead of asking for them. Runway's help page notes that the input image acts as the first frame, so fix problems in the image before you animate it.</p>
+<h2 id="preventing-ai-video-artifacts-before-generation">Preventing AI Video Artifacts Before Generation</h2>
+<p>Prevention is often easier than repairing a badly distorted clip.</p>
+<p>Before generating footage:</p>
+<ul>
+<li>Use a clear, well-composed reference image.</li>
+<li>Keep the subject and background visually distinct.</li>
+<li>Describe one main action.</li>
+<li>Avoid contradictory instructions.</li>
+<li>Keep important objects visible.</li>
+<li>Use simple camera movement.</li>
+<li>Maintain consistent lighting and character details.</li>
+</ul>
+<p>For short videos, clarity usually matters more than complexity. A simple scene with believable movement can communicate more effectively than a crowded scene filled with unstable details.</p>
+<h2 id="related-guides">Related Guides</h2>
+<p>Learn the fixes in more depth with <a href="/articles/fix-ai-video-flicker/">how to fix AI video flicker</a>, <a href="/articles/ai-video-text-garbled/">AI video text garbled</a> and <a href="/articles/upscale-ai-video/">how to upscale AI video</a>. Use the <a href="/articles/ai-video-quality-checklist/">AI video quality checklist</a> as a final gate before you publish, and keep this list of common AI video artifacts nearby while reviewing.</p>
+<h2 id="sources">Sources</h2>
+<div class="sources">
+
+* Runway, [Gen-4 Video Prompting Guide](https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide)
+* Runway, [Creating with Gen-4 Video](https://help.runwayml.com/hc/en-us/articles/37327109429011-Creating-with-Gen-4-Video)
+* arXiv, [T2VTextBench: a human evaluation benchmark for textual control in video generation models (2025)](https://arxiv.org/abs/2505.04946)
+
+</div>
+
+<h2 id="faq">FAQ</h2>
+<h3>What are the most common AI video artifacts?</h3>
+<p>Common issues include distorted faces, incorrect hands, changing object shapes, flickering backgrounds, unnatural movement, inconsistent lighting, and unstable perspective.</p>
+<h3>Can AI video artifacts be fixed after generation?</h3>
+<p>Some artifacts can be reduced through editing, selective regeneration, or targeted correction. Severe distortions may require generating the shot again.</p>
+<h3>Why do AI video backgrounds flicker?</h3>
+<p>Background flicker can occur when the generated frames do not maintain consistent textures, edges, or spatial relationships throughout the clip.</p>
+<h3>How can I reduce AI video artifacts in image-to-video generation?</h3>
+<p>Start with a clear reference image, use simple motion instructions, avoid crowded scenes, and keep camera movement restrained.</p>
+<h3>Should I regenerate a clip if I notice an artifact?</h3>
+<p>Regenerate when the artifact affects the subject, action, or continuity and cannot be corrected cleanly. Minor imperfections may be acceptable if they do not distract from the intended message.</p>
+<aside class="shop" aria-label="Helpful picks"><h2 class="h2" style="font-size:1.15rem">Helpful picks</h2><p class="shopnote">Related items on Amazon for this guide. Each link opens Amazon search results, so you can compare brands, reviews and current prices yourself.</p><ul><li><a href="https://www.amazon.com/s?k=monitor+calibration+tool&amp;tag=scenelabs-20" rel="sponsored nofollow" target="_blank">Monitor calibration tool</a></li><li><a href="https://www.amazon.com/s?k=closed+back+over+ear+headphones&amp;i=photo&amp;tag=scenelabs-20" rel="sponsored nofollow" target="_blank">Closed-back headphones</a></li><li><a href="https://www.amazon.com/s?k=video+editing+book+for+beginners&amp;i=stripbooks&amp;tag=scenelabs-20" rel="sponsored nofollow" target="_blank">Video editing book</a></li></ul><p class="disc">As an Amazon Associate we earn from qualifying purchases.</p></aside>
+<p class="sources"><a href="/disclaimer/">Read our disclaimer</a> &middot; Spotted a mistake? Email <a href="mailto:hello@getscenelabs.com">hello@getscenelabs.com</a> and we will fix it.</p>
+</article><div class="related"><h2 class="h2">Keep reading</h2><div class="grid"><article class="card"><img src="/img/ai-video-quality-checklist-sm.jpg" alt="Two frames from a SceneLabs short: a hand holding a sponge to a worried cartoon toaster oven, and a hand pulling the plug on the oven, used as examples for a quality check." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/ai-video-quality-checklist/">AI Video Quality Checklist: 12 Flaws to Catch Before You Publish</a></h3><p>A practical pre-publish checklist for AI video, based on the flaws we found in our own shorts: faces, hands, text, physics, continuity, sound and labels.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/image-to-video-vs-text-to-video-sm.jpg" alt="Two frames from a SceneLabs AI short: a worried cartoon kettle before cleaning and the same kettle smiling after, showing a still keyframe used as the start of a clip." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/image-to-video-vs-text-to-video/">Image-to-Video vs Text-to-Video: Which Should You Use for Short Videos?</a></h3><p>Text-to-video is fast for ideas, image-to-video gives you control over the look. Here is when to use each, based on what official guides say and what we do in practice.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/ai-video-prompt-formula-sm.jpg" alt="Two frames from a SceneLabs AI short: two worried cartoon bananas on a kitchen counter and the same bananas smiling and fresh after the fix." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/ai-video-prompt-formula/">How to Write AI Video Prompts: A Five-Part Formula That Works</a></h3><p>A simple five-part structure for video prompts, the rules Runway and Google recommend, and a one-action-per-shot habit.</p><div class="meta">4 min read &middot; Updated Dec 2026</div></div></article><article class="card"><img src="/img/camera-movement-words-ai-video-prompts-sm.jpg" alt="SceneLabs AI infographic listing common camera movement words for AI video prompts: pan, tilt, dolly, tracking, orbit and zoom." width="600" height="400" loading="lazy"><div class="body"><a class="pill" href="/category/ai-video-basics/">AI Video Basics</a><h3><a href="/articles/camera-movement-words-ai-video-prompts/">Camera Movement Words for AI Video Prompts: A Practical Guide</a></h3><p>AI video camera movement prompts explained: pan, tilt, dolly, tracking, orbit and zoom, with prompt examples and the mistakes that confuse video models.</p><div class="meta">7 min read &middot; Updated Dec 2026</div></div></article></div></div></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div style="max-width:340px"><h2>SceneLabs AI</h2><p>Practical guides to AI video creation, AI tools for creators, workflows and how to keep your skills current.</p><p>&copy; 2026 SceneLabs. All rights reserved.</p></div>
+<div><h2>Topics</h2><ul><li><a href="/category/ai-video-basics/">AI Video Basics</a></li><li><a href="/category/creator-tools/">Creator Tools</a></li><li><a href="/category/workflows-and-updates/">Workflows &amp; Updates</a></li><li><a href="/articles/">All articles</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+<div><h2>More from SceneLabs</h2><ul><li><a href="https://tips.getscenelabs.com/">SceneLabs Tips</a> <br><span>Home, kitchen and everyday hacks</span></li><li><a href="https://getscenelabs.com/">getscenelabs.com</a></li></ul></div>
+</div></div></footer></body></html>
